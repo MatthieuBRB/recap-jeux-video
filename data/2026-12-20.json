@@ -4,7 +4,7 @@
  "au": "2026-12-20",
  "une": {
   "titre": "EA fusionne avec Savvy Games Group pour former Savvy Entertainment",
-  "texte": "Le fonds saoudien PIF, qui possède EA depuis août, réunit l’éditeur et Savvy Games Group sous un même toit, dirigé par Andrew Wilson. Battlefield et EA FC y côtoient les jeux mobiles de Scopely comme Pokémon Go ; EA reste une marque, et l’opération attend encore le feu vert des régulateurs. Côté annonces, Falcom lance la conclusion de son arc Calvard et Pearl Abyss donne enfin une année à DokeV.",
+  "texte": "Le fonds souverain saoudien PIF, propriétaire d’EA depuis août, réunit l’éditeur et Savvy Games Group sous un même groupe dirigé par Andrew Wilson. Battlefield et EA FC y rejoignent les jeux mobiles de Scopely comme Pokémon Go ; EA garde son nom, et l’opération attend encore l’accord des régulateurs. Le reste de la semaine : Palworld retiré de l’Epic Games Store, une suite pour 007 First Light et une date pour Squadron 42.",
   "yt": "PeHxMayIpaI",
   "legende": "Battlefield 6, l’une des licences d’EA",
   "chaine": "Battlefield",
@@ -12,82 +12,13 @@
  },
  "sorties": [
   {
-   "nom": "RollerCoaster Tycoon 3: Complete Edition",
+   "nom": "Fire Emblem: Fortune’s Weave : vague 2 du pass d’extension",
    "date": "2026-12-16",
-   "genre": "Gestion",
+   "genre": "Mise à jour",
    "plateformes": [
     "Switch 2"
    ],
-   "texte": "Le parc d’attractions d’Atari passe sur Switch 2, sorti sans prévenir sous forme de mise à niveau.",
-   "yt": "aMAHxAaNN5Y",
-   "chaine": "Atari",
-   "img": "img/aMAHxAaNN5Y.jpg"
-  },
-  {
-   "nom": "Meat Engine",
-   "date": "2026-12-16",
-   "genre": "FPS",
-   "plateformes": [
-    "PC"
-   ],
-   "texte": "Un boomer-shooter rapide et sanglant, avec une démo sur Steam.",
-   "yt": "rba56emfBSA",
-   "chaine": "Sofa Gremlin",
-   "img": "img/rba56emfBSA.jpg"
-  },
-  {
-   "nom": "Hardpack Rally",
-   "date": "2026-12-16",
-   "genre": "Course",
-   "plateformes": [
-    "PC"
-   ],
-   "texte": "Du rallye en accès anticipé sur Steam, avec une démo pour essayer.",
-   "yt": "SLbK_c3irWg",
-   "chaine": "Hardpack Rally",
-   "img": "img/SLbK_c3irWg.jpg"
-  },
-  {
-   "nom": "Ridge Racer 2",
-   "date": "2026-12-17",
-   "genre": "Course",
-   "plateformes": [
-    "PS5",
-    "PS4",
-    "Xbox Series",
-    "Switch",
-    "Switch 2"
-   ],
-   "texte": "Le jeu d’arcade de Namco de 1994 arrive pour la première fois sur console de salon, via Hamster. La version Arcade Archives 2 ajoute un contre-la-montre et le jeu à quatre.",
-   "yt": "GokXWUoo9nk",
-   "fort": true,
-   "chaine": "PlayStation",
-   "img": "img/GokXWUoo9nk.jpg"
-  },
-  {
-   "nom": "Nekozamurai",
-   "date": "2026-12-17",
-   "genre": "Action",
-   "plateformes": [
-    "PS5",
-    "Switch 2"
-   ],
-   "texte": "Un jeu PlayStation de 1999 ressorti dans la collection Console Archives de Hamster.",
-   "yt": "3NBOPiiJAPs",
-   "chaine": "HAMSTER Corporation",
-   "img": "img/3NBOPiiJAPs.jpg"
-  },
-  {
-   "nom": "Hotel Milgram",
-   "date": "2026-12-17",
-   "genre": "Horreur",
-   "plateformes": [
-    "PC"
-   ],
-   "texte": "Un jeu d’horreur édité par Fruitbat Factory, avec une démo sur Steam.",
-   "yt": "wepITZ_saCw",
-   "chaine": "Fruitbat Factory",
-   "img": "img/wepITZ_saCw.jpg"
+   "texte": "Deuxième des trois vagues de contenu payant du dernier Fire Emblem, accompagnée d’une mise à jour gratuite 1.2.0 pour tous les joueurs."
   },
   {
    "nom": "Vampire Party",
@@ -96,37 +27,25 @@
    "plateformes": [
     "PC"
    ],
-   "texte": "Les auteurs de Vampire Survivors sortent un jeu de soirée à quatre, en local ou en ligne, où l’on se jette des pierres, des missiles et même les autres joueurs. Vendu 1,99 $.",
+   "texte": "poncle, le studio de Vampire Survivors, sort sans prévenir un jeu de soirée à quatre, en local ou en ligne. Gratuit les deux premiers jours, puis 1,99 $.",
    "yt": "hwqwEZtua5c",
    "chaine": "Gematsu",
    "img": "img/hwqwEZtua5c.jpg"
-  },
-  {
-   "nom": "Orion",
-   "date": "2026-12-21",
-   "genre": "Stratégie",
-   "plateformes": [
-    "PC"
-   ],
-   "texte": "Un 4X en temps réel dans une galaxie générée de façon procédurale. Accès anticipé.",
-   "yt": "dD7L_STQPB4",
-   "chaine": "Low Orbit Games",
-   "img": "img/dD7L_STQPB4.jpg"
-  },
-  {
-   "nom": "Silent Authority: Blood & Bourbon",
-   "date": "2026-12-23",
-   "genre": "Stratégie",
-   "plateformes": [
-    "PC"
-   ],
-   "texte": "Gérer une organisation criminelle dans le New York des années 1920, entre stratégie et action-RPG. Accès anticipé.",
-   "yt": "sjv3yCQ2tSw",
-   "chaine": "Complex Universe",
-   "img": "img/sjv3yCQ2tSw.jpg"
   }
  ],
  "trailers": [
+  {
+   "nom": "Squadron 42",
+   "studio": "Cloud Imperium Games",
+   "sortie": "30 juin 2027",
+   "plateformes": [
+    "PC"
+   ],
+   "texte": "Annoncée en 2012, la campagne solo liée à Star Citizen a enfin une date, avec la réalité virtuelle prise en charge dès le lancement.",
+   "yt": "D2PJzlonUYw",
+   "chaine": "Squadron 42",
+   "img": "img/D2PJzlonUYw.jpg"
+  },
   {
    "nom": "The Legend of Heroes: Trails beyond the Horizon II",
    "studio": "Nihon Falcom",
@@ -136,7 +55,7 @@
     "PS5",
     "Switch 2"
    ],
-   "texte": "Annoncé le 17 décembre, il clôt l’arc de Calvard. Falcom lance aussi les remakes de Trails in the Sky the 3rd et de Trails from Zero, sans date.",
+   "texte": "Le 14e épisode des Trails conclura l’arc de Calvard. Falcom annonce aussi les remakes de Trails in the Sky the 3rd et de Trails from Zero.",
    "nouveau": true
   },
   {
@@ -148,7 +67,7 @@
     "PS5",
     "Xbox Series"
    ],
-   "texte": "Nouvelle séquence de jeu dans une ville côtière d’inspiration coréenne : pistolets à eau, marteaux géants et créatures Dokebi en renfort.",
+   "texte": "Le jeu de créatures des auteurs de Black Desert a enfin une année. Nouvelle séquence dans une ville côtière d’inspiration coréenne, avec pistolets à eau et marteaux géants.",
    "yt": "1oZjwUUNIpU",
    "chaine": "PlayStation",
    "img": "img/1oZjwUUNIpU.jpg"
@@ -166,123 +85,75 @@
     "Switch",
     "Switch 2"
    ],
-   "texte": "Le troisième trailer présente les huit Robot Masters et donne la date de sortie.",
+   "texte": "Le troisième trailer présente les huit Robot Masters et donne la date. Proto Man sera jouable aux côtés de Mega Man.",
    "yt": "AUZSv1OItPs",
    "chaine": "Capcom USA",
    "img": "img/AUZSv1OItPs.jpg"
-  },
-  {
-   "nom": "Squadron 42",
-   "studio": "Cloud Imperium Games",
-   "sortie": "30 juin 2027",
-   "plateformes": [
-    "PC"
-   ],
-   "texte": "La campagne solo liée à Star Citizen a enfin une date, avec la VR prise en charge dès le lancement.",
-   "yt": "D2PJzlonUYw",
-   "chaine": "Squadron 42",
-   "img": "img/D2PJzlonUYw.jpg"
-  },
-  {
-   "nom": "Lords of the Fallen II",
-   "studio": "CI Games",
-   "sortie": "29 avril 2027",
-   "plateformes": [
-    "PC",
-    "PS5",
-    "Xbox Series",
-    "Switch 2"
-   ],
-   "texte": "Une nouvelle vidéo centrée sur le combat, plus offensif que dans le premier.",
-   "yt": "xXr0d1_3m3I",
-   "chaine": "CI Games",
-   "img": "img/xXr0d1_3m3I.jpg"
-  },
-  {
-   "nom": "Forza Horizon 6: Racers Paradise",
-   "studio": "Playground Games",
-   "sortie": "21 janvier 2027",
-   "plateformes": [
-    "PC",
-    "Xbox Series"
-   ],
-   "texte": "L’extension emmène la course à Okinawa ; cette vidéo montre ses différents paysages.",
-   "yt": "A3lFPyKbgUo",
-   "chaine": "Forza",
-   "img": "img/A3lFPyKbgUo.jpg"
-  },
-  {
-   "nom": "Armatus",
-   "studio": "Fictions",
-   "sortie": "7 janvier 2027",
-   "plateformes": [
-    "PC",
-    "PS5",
-    "Xbox Series",
-    "Switch 2"
-   ],
-   "texte": "Trailer de lancement de ce jeu de tir à la troisième personne aux allures de roguelite.",
-   "yt": "7iblWufbAPI",
-   "chaine": "PlayStation",
-   "img": "img/7iblWufbAPI.jpg"
-  },
-  {
-   "nom": "Moonblade: The Goddess of the Abyss",
-   "studio": "Studio non précisé",
-   "sortie": "2027",
-   "plateformes": [
-    "PC"
-   ],
-   "texte": "Un metroidvania en 3D révélé le 18 décembre avec une première séquence de jeu.",
-   "yt": "mK3UQpE5vhI",
-   "nouveau": true,
-   "chaine": "Moonblade",
-   "img": "img/mK3UQpE5vhI.jpg"
-  },
-  {
-   "nom": "Falling Frontier",
-   "studio": "Stutter Fox Studios",
-   "sortie": "Pas de date",
-   "plateformes": [
-    "PC"
-   ],
-   "texte": "Le jeu de stratégie spatiale en temps réel se remontre ; le studio prépare maintenant une démo.",
-   "yt": "sTwBSfh4lMY",
-   "chaine": "Stutter Fox Studios",
-   "img": "img/sTwBSfh4lMY.jpg"
   }
  ],
  "industrie": [
   {
+   "titre": "Palworld retiré de l’Epic Games Store, collaboration Fortnite annulée",
+   "texte": "Epic a annulé la tenue Depresso promise aux acheteurs de Palworld en reconnaissant une erreur de son côté. Les acheteurs sont remboursés et gardent le jeu ; son retour sur la boutique n’a pas de date.",
+   "source": {
+    "nom": "Kotaku",
+    "url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459"
+   }
+  },
+  {
+   "titre": "Sony ne veut pas presser le passage à la PS6",
+   "texte": "Le PDG Hiroki Totoki estime que la PS5, passée les 100 millions, se porte assez bien pour ne pas forcer une nouvelle génération. Une PS6 dès fin 2027 paraît donc moins probable.",
+   "source": {
+    "nom": "Game Developer",
+    "url": "https://gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation"
+   }
+  },
+  {
    "titre": "007 First Light dépasse 5 millions et aura une suite",
-   "texte": "IO Interactive annonce avec Amazon MGM qu’une suite est en développement. Le premier, sorti en mai, est le jeu du studio qui s’est vendu le plus vite ; la version Switch 2 arrive le 18 mars.",
+   "texte": "IO Interactive développe une suite avec Amazon MGM. Sorti en mai, le premier est le jeu du studio qui s’est vendu le plus vite.",
    "source": {
     "nom": "Gematsu",
     "url": "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development"
    }
   },
   {
-   "titre": "Persona 3 Reload passe les 4 millions",
-   "texte": "Atlus annonce plus de 4 millions d’exemplaires expédiés et vendus en numérique, soit un million de plus depuis juin.",
+   "titre": "Pragmata passe les 3 millions",
+   "texte": "Capcom annonce plus de 3 millions de ventes pour cette nouvelle licence sortie en avril. La preuve qu’un jeu original peut se vendre autant qu’une suite.",
+   "source": {
+    "nom": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million"
+   }
+  },
+  {
+   "titre": "Persona 3 Reload atteint 4 millions",
+   "texte": "Atlus compte plus de 4 millions d’exemplaires expédiés et vendus en numérique, un million de plus qu’en juin.",
    "source": {
     "nom": "Gematsu",
     "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million"
    }
   },
   {
-   "titre": "Licenciements chez GameMaker",
-   "texte": "L’éditeur du moteur supprime des postes en ingénierie, test et communauté, sans dire combien, et change de modèle économique. Dès le 1er janvier, vendre un jeu fait avec GMRT ne demandera plus de licence payante, sauf sur console.",
+   "titre": "Pas de Next Fest de remplacement sur Steam",
+   "texte": "Valve refusera les événements tiers centrés sur les démos, qui butent sur le même retard de validation que celui qui a fait annuler le Next Fest de février. Près de 35 000 jeux sont sortis sur Steam cette année.",
    "source": {
-    "nom": "PocketGamer.biz",
-    "url": "https://www.pocketgamer.biz/gamemaker-lays-off-staff-as-it-changes-its-business-model/"
+    "nom": "PC Gamer",
+    "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
    }
   },
   {
-   "titre": "Un film Halo et une série Warcraft chez Skydance",
-   "texte": "Xbox élargit son partenariat avec Skydance, déjà engagé sur Minecraft et Call of Duty. Aucune date n’est donnée.",
+   "titre": "Marathon aura une version gratuite en mars",
+   "texte": "Bungie lancera une Starter Edition gratuite avec la mise à jour Evolved, un an après la sortie. Ceux qui ont acheté le jeu pourront plus facilement inviter des amis.",
    "source": {
-    "nom": "Gematsu",
-    "url": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series"
+    "nom": "Kotaku",
+    "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008"
+   }
+  },
+  {
+   "titre": "Le remake de KOTOR a failli sauter des Game Awards",
+   "texte": "Selon Bloomberg, Geoff Keighley a retiré le trailer après sa fuite sur la boutique Xbox, puis demandé à Saber de payer pour le garder. Le studio dit n’avoir rien versé, mais a perdu la place de clôture.",
+   "source": {
+    "nom": "Kotaku",
+    "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926"
    }
   }
  ],
@@ -290,11 +161,6 @@
   {
    "date": "2026-12-22",
    "nom": "Nintendo Direct consacré au film Zelda"
-  },
-  {
-   "date": "2027-01-07",
-   "nom": "Armatus",
-   "note": "PC, PS5, Xbox Series, Switch 2"
   },
   {
    "date": "2027-01-15",
@@ -330,11 +196,35 @@
  "sources": [
   {
    "nom": "Game Developer, fusion EA et Savvy",
-   "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
+   "url": "https://gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
   },
   {
    "nom": "PC Gamer, Savvy Entertainment",
    "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/"
+  },
+  {
+   "nom": "Insider Gaming, Palworld et Fortnite",
+   "url": "https://insider-gaming.com/fortnite-palworld-canceled-indefinitely/"
+  },
+  {
+   "nom": "Push Square, Sony et la PS6",
+   "url": "https://pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+  },
+  {
+   "nom": "Game Developer, suite de 007 First Light",
+   "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm"
+  },
+  {
+   "nom": "PC Gamer, Pragmata",
+   "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/"
+  },
+  {
+   "nom": "Kotaku, Steam et les événements tiers",
+   "url": "https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833"
+  },
+  {
+   "nom": "Insider Gaming, Marathon Starter Edition",
+   "url": "https://insider-gaming.com/bungie-announces-marathon-free-starter-edition-march/"
   },
   {
    "nom": "KOUB, news du 16 décembre",
@@ -345,24 +235,36 @@
    "url": "https://koub.substack.com/p/les-news-du-vendredi-18-decembre"
   },
   {
-   "nom": "Pause Hardware, sorties PC de la semaine de Noël",
-   "url": "https://pausehardware.com/sorties-pc-semaine-noel-six-jeux/"
-  },
-  {
-   "nom": "RetroGems, sorties de décembre",
-   "url": "https://retrogems.fr/sorties-jv/decembre-2026/"
-  },
-  {
-   "nom": "VGC, Ridge Racer 2",
-   "url": "https://www.videogameschronicle.com/news/namcos-arcade-classic-ridge-racer-2-gets-its-first-ever-home-console-release-this-week/"
+   "nom": "KOUB, petites news du 19 décembre",
+   "url": "https://koub.substack.com/p/les-petites-news-du-samedi-19-decembre"
   },
   {
    "nom": "Gematsu, Vampire Party",
    "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available"
   },
   {
-   "nom": "Operation Rainfall, Trails beyond the Horizon II",
-   "url": "https://operationrainfall.com/2026/12/16/trails-beyond-the-horizon-ii-launches-2027-for-ps5-switch-2-steam-trails-in-the-sky-the-3rd-and-trails-from-zero-remakes-announced/"
+   "nom": "Insider Gaming, Vampire Party",
+   "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party/"
+  },
+  {
+   "nom": "Nintendo, pass d’extension de Fire Emblem: Fortune’s Weave",
+   "url": "https://www.nintendo.com/th/news/article/4V8uzsmeEK8Vswr074n69m"
+  },
+  {
+   "nom": "Gematsu, Squadron 42",
+   "url": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027"
+  },
+  {
+   "nom": "PC Gamer, Squadron 42",
+   "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
+  },
+  {
+   "nom": "Gematsu, Trails beyond the Horizon II",
+   "url": "https://gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc"
+  },
+  {
+   "nom": "Nintendo Life, Trails beyond the Horizon II",
+   "url": "https://nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027"
   },
   {
    "nom": "Gematsu, DokeV",
@@ -371,10 +273,6 @@
   {
    "nom": "Gematsu, Mega Man: Dual Override",
    "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027"
-  },
-  {
-   "nom": "VideoGamer, Squadron 42",
-   "url": "https://www.videogamer.com/news/squadron-42-release-date-june-30-2027/"
   },
   {
    "nom": "RPG Site, Persona 4 Revival",
