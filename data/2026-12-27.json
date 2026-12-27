@@ -1,0 +1,274 @@
+{
+ "id": "2026-12-27",
+ "du": "2026-12-20",
+ "au": "2026-12-27",
+ "une": {
+  "titre": "La FTC poursuit Roblox pour avoir trompé les parents sur la sécurité des enfants",
+  "texte": "L’autorité américaine de la concurrence, avec la Pennsylvanie et l’Utah, attaque Roblox et son PDG David Baszucki. Elle reproche à la plateforme de promettre une protection des enfants qu’elle n’assure pas et de violer la loi COPPA sur les données des mineurs. Roblox conteste. C’est l’une des plus grosses offensives réglementaires contre une plateforme de jeu, dans une semaine de Noël sinon calme : premier trailer du film Zelda, une nouvelle extension gratuite pour Silksong et Project G.G. mis en pause chez PlatinumGames.",
+  "yt": "eAvXhNlO-rA",
+  "legende": "Roblox, bande-annonce officielle de 2020",
+  "chaine": "Roblox",
+  "img": "img/une-eAvXhNlO-rA.jpg"
+ },
+ "sorties": [
+  {
+   "nom": "Wuthering Waves : version 4.0 « Embers of the Everbright »",
+   "date": "2026-12-22",
+   "genre": "Mise à jour",
+   "plateformes": [
+    "PC",
+    "PS5",
+    "Xbox Series",
+    "Mobile"
+   ],
+   "texte": "Le jeu de Kuro Games ouvre un nouveau chapitre d’un an avec une région, Sierra Buffalo, une première zone sous-marine à explorer, un exosquelette gratuit et deux nouveaux personnages.",
+   "yt": "N5bYI5AH5as",
+   "chaine": "Wuthering Waves",
+   "img": "img/N5bYI5AH5as.jpg"
+  },
+  {
+   "nom": "Honkai: Star Rail : version 4.8 « Traveler from the Film Reel »",
+   "date": "2026-12-23",
+   "genre": "Mise à jour",
+   "plateformes": [
+    "PC",
+    "PS5",
+    "Mobile"
+   ],
+   "texte": "Collaboration avec Zenless Zone Zero : Ellen et Astra Yao rejoignent l’équipe, et Astra Yao est offerte à la connexion. La mise à jour annonce aussi la version 5.0.",
+   "yt": "OzbfCoIYG-I",
+   "chaine": "Honkai: Star Rail",
+   "img": "img/OzbfCoIYG-I.jpg"
+  }
+ ],
+ "trailers": [
+  {
+   "nom": "Hollow Knight: Silksong – Steelslayer",
+   "studio": "Team Cherry",
+   "sortie": "2027",
+   "plateformes": [
+    "PC",
+    "PS5",
+    "PS4",
+    "Xbox Series",
+    "Xbox One",
+    "Switch",
+    "Switch 2"
+   ],
+   "texte": "Deuxième extension gratuite, deux semaines après Sea of Sorrow. Elle met en scène Sharpe, un personnage imaginé par un contributeur du Kickstarter.",
+   "yt": "CEJm5_Rj8VY",
+   "nouveau": true,
+   "chaine": "Team Cherry",
+   "img": "img/CEJm5_Rj8VY.jpg"
+  },
+  {
+   "nom": "Danganronpa 2x2",
+   "studio": "Spike Chunsoft",
+   "sortie": "14 janvier 2027",
+   "plateformes": [
+    "PC",
+    "PS5",
+    "Xbox Series",
+    "Switch",
+    "Switch 2"
+   ],
+   "texte": "Le trailer des personnages présente la classe de ce remake de Danganronpa 2, qui ajoute un nouveau scénario à l’original. Sortie dans trois semaines.",
+   "yt": "VPWkBnkBF2w",
+   "chaine": "Spike Chunsoft, Inc.",
+   "img": "img/VPWkBnkBF2w.jpg"
+  }
+ ],
+ "industrie": [
+  {
+   "titre": "Premier trailer du film Zelda, en salles le 30 avril 2027",
+   "texte": "Nintendo et Sony Pictures ont montré le film en prise de vues réelles lors d’un Direct sans aucune annonce de jeu. Benjamin Evan Ainsworth joue Link, Bo Bragason Zelda.",
+   "source": {
+    "nom": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
+   }
+  },
+  {
+   "titre": "Project G.G., le dernier projet de Kamiya chez Platinum, mis en pause",
+   "texte": "Le PDG de PlatinumGames confirme que le développement est suspendu au profit d’un autre projet, sans exclure une reprise. Annoncé en 2020, le jeu avait perdu son créateur, parti en 2023.",
+   "source": {
+    "nom": "GamesRadar",
+    "url": "https://www.gamesradar.com/games/action/after-6-years-of-silence-development-has-been-paused-on-devil-may-cry-creator-hideki-kamiyas-final-project-at-platinumgames-but-devs-say-never-say-never-on-its-completion/"
+   }
+  },
+  {
+   "titre": "Destiny: Rising va fermer",
+   "texte": "NetEase arrête son spin-off mobile de Destiny l’an prochain, moins de deux ans après sa sortie. Le jeu est déjà retiré des boutiques et les achats sont coupés : un nouveau coup dur pour la licence de Bungie.",
+   "source": {
+    "nom": "Kotaku",
+    "url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651"
+   }
+  },
+  {
+   "titre": "Sony gagne le procès sur les remboursements de droits de douane",
+   "texte": "Un juge fédéral rejette l’action collective qui voulait que Sony reverse aux acheteurs de PS5 les droits de douane qui lui ont été remboursés. Le contrat de vente ne prévoyait rien à ce sujet, selon lui.",
+   "source": {
+    "nom": "Kotaku",
+    "url": "https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253"
+   }
+  },
+  {
+   "titre": "Fortnite : 48 millions de dollars de plus rendus aux joueurs",
+   "texte": "La FTC verse une troisième vague de remboursements, en 669 977 paiements, aux joueurs américains poussés à des achats non voulus. Elle découle de l’accord de 2022 avec Epic.",
+   "source": {
+    "nom": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/"
+   }
+  },
+  {
+   "titre": "Nintendo prend le contrôle de PUX",
+   "texte": "Nintendo passe de 49 % à 70 % de cette société d’Osaka spécialisée en reconnaissance d’image, qui l’aide déjà sur ses outils de développement, pour 210 millions de yens. L’opération doit être finalisée le 1er avril 2027.",
+   "source": {
+    "nom": "Nintendo",
+    "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"
+   }
+  },
+  {
+   "titre": "Aion ferme en Amérique du Nord après 17 ans",
+   "texte": "NCSoft arrête les serveurs nord-américains du MMORPG en janvier ; Insider Gaming donne le 19, PC Gamer le 4. La boutique est fermée et les achats depuis le 20 octobre seront remboursés.",
+   "source": {
+    "nom": "Insider Gaming",
+    "url": "https://insider-gaming.com/aion-shutting-down-in-north-america-after-17-years/"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2027-01-14",
+   "nom": "Danganronpa 2x2",
+   "note": "PC, PS5, Xbox Series, Switch, Switch 2"
+  },
+  {
+   "date": "2027-01-15",
+   "nom": "Stranger Than Heaven",
+   "note": "PC, PS5, Xbox Series"
+  },
+  {
+   "date": "2027-01-26",
+   "nom": "Forza Horizon 6",
+   "note": "version PS5, avec la première extension"
+  },
+  {
+   "date": "2027-01-28",
+   "nom": "Metroid Ravenous",
+   "note": "Switch 2"
+  },
+  {
+   "date": "2027-02-04",
+   "nom": "Metro 2039",
+   "note": "PC, PS5, Xbox Series"
+  },
+  {
+   "date": "2027-02-18",
+   "nom": "Persona 4 Revival",
+   "note": "PC, PS5, Xbox Series ; Switch 2 le 20 mai"
+  },
+  {
+   "date": "2027-02-23",
+   "nom": "Fable",
+   "note": "PC, PS5, Xbox Series"
+  }
+ ],
+ "sources": [
+  {
+   "nom": "PC Gamer, la FTC poursuit Roblox",
+   "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/"
+  },
+  {
+   "nom": "Bloomberg, Roblox poursuivi par la FTC",
+   "url": "https://news.bloombergtax.com/ip-law/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety"
+  },
+  {
+   "nom": "FTC, plainte contre Roblox",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2523015robloxcomplaint.pdf"
+  },
+  {
+   "nom": "GamesRadar, trailer du film Zelda",
+   "url": "https://www.gamesradar.com/entertainment/live-action-movies/the-legend-of-zelda-movie-trailer/"
+  },
+  {
+   "nom": "Gematsu, Zelda Movie Direct",
+   "url": "https://www.gematsu.com/event/the-legend-of-zelda-movie-direct-december-22-2026"
+  },
+  {
+   "nom": "PC Gamer, Project G.G.",
+   "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/"
+  },
+  {
+   "nom": "PC Gamer, fin de Destiny: Rising",
+   "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/"
+  },
+  {
+   "nom": "PC Gamer, Sony et les droits de douane",
+   "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/"
+  },
+  {
+   "nom": "Game Developer, Sony et les droits de douane",
+   "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers"
+  },
+  {
+   "nom": "Insider Gaming, remboursements Fortnite",
+   "url": "https://insider-gaming.com/fortnite-refund-claims-ftc/"
+  },
+  {
+   "nom": "Gematsu, Nintendo et PUX",
+   "url": "https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation"
+  },
+  {
+   "nom": "PC Gamer, fermeture d’Aion",
+   "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/"
+  },
+  {
+   "nom": "Gematsu, Wuthering Waves 4.0",
+   "url": "https://gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22"
+  },
+  {
+   "nom": "Kuro Games, communiqué Wuthering Waves",
+   "url": "https://via.ritzau.dk/pressemeddelelse/14733130/hk-kuro-games-limited?lang=en"
+  },
+  {
+   "nom": "Gematsu, Honkai: Star Rail 4.8",
+   "url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23"
+  },
+  {
+   "nom": "HoYoverse, communiqué Honkai: Star Rail 4.8",
+   "url": "https://www.gamespress.com/Honkai-Star-Rail-Version-48-Traveler-from-the-Film-Reel-Arrives-on-Dec"
+  },
+  {
+   "nom": "Gematsu, Silksong Steelslayer",
+   "url": "https://gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
+  },
+  {
+   "nom": "PC Gamer, Silksong Steelslayer",
+   "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/"
+  },
+  {
+   "nom": "Gematsu, date de Danganronpa 2x2",
+   "url": "https://www.gematsu.com/2026/09/danganronpa-2x2-launches-january-14-2027"
+  },
+  {
+   "nom": "Spike Chunsoft, date de Danganronpa 2x2",
+   "url": "https://www.spike-chunsoft.com/?p=10237"
+  },
+  {
+   "nom": "Gematsu, Forza Horizon 6 sur PS5",
+   "url": "https://www.gematsu.com/2026/10/forza-horizon-6-for-ps5-launches-january-26-2027-alongside-first-expansion"
+  },
+  {
+   "nom": "GamesRadar, calendrier des sorties",
+   "url": "https://www.gamesradar.com/uk/video-game-release-dates/"
+  },
+  {
+   "nom": "RPG Site, Persona 4 Revival",
+   "url": "https://www.rpgsite.net/news/20578-persona-4-revival-launches-on-february-18-2027"
+  },
+  {
+   "nom": "Gematsu, date de Fable",
+   "url": "https://gematsu.com/2026/06/fable-launches-february-23-2027"
+  }
+ ]
+}
